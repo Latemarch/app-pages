@@ -31,66 +31,106 @@
 
 <div class="lang-block" lang="ko">
   <h1>ezSplit 개인정보 처리방침</h1>
-  <p class="updated">최종 수정일: 2026년 9월 21일</p>
+  <p class="updated">최종 수정일: 2026년 12월 21일</p>
 
-  <p>ezSplit(이하 "앱")은 여행·모임 등에서 발생한 지출을 인원끼리 나눠 계산하는 앱입니다. 이 방침은 앱이 어떤 정보를 다루는지 설명합니다.</p>
+  <p>ezSplit(이하 "앱")은 여행·모임 등에서 발생한 지출을 인원끼리 나눠 계산하는 앱입니다. 이 방침은 앱이 어떤 정보를 수집·이용·보관하고, 어떻게 삭제할 수 있는지 설명합니다.</p>
 
-  <h2>1. 앱은 서버를 운영하지 않습니다</h2>
-  <p>ezSplit은 회원가입, 로그인, 계정 시스템이 없습니다. 여정 이름, 지출 내역, 참여자 이름, 프로필 사진/이모지 등 앱에서 입력하는 모든 데이터는 <strong>사용자의 기기 안에만 저장</strong>되며, 어떤 외부 서버로도 전송되지 않습니다.</p>
+  <h2>1. 기기에만 저장되는 정보</h2>
+  <p>공유하지 않은 여정의 이름, 참여자, 지출 내역, 금액, 정산 결과는 <strong>사용자의 기기 안에만 저장</strong>되며 서버로 전송되지 않습니다. 정산 이미지 저장도 기기 안에서만 처리됩니다.</p>
 
-  <h2>2. 수집하는 개인정보</h2>
-  <p>앱 자체는 이름, 사진, 지출 금액 등 사용자가 직접 입력한 정보 외에 별도로 수집하는 개인정보가 없습니다. 광고 SDK, 분석(애널리틱스) 도구, 크래시 리포팅 도구를 사용하지 않습니다.</p>
+  <h2>2. 서버에 저장되는 정보</h2>
+  <ul>
+    <li><strong>계정 정보</strong>: 앱을 처음 쓰면 익명 계정 식별자(무작위 ID)가 만들어집니다. Google 계정으로 로그인하면 Google이 제공하는 이메일 주소와 계정 식별자가 연결됩니다.</li>
+    <li><strong>프로필</strong>: 표시 이름, 색상, 프로필 사진 또는 이모지. 프로필 사진은 기기의 사진 선택 화면에서 고른 한 장만 업로드되며, 앱은 사진 라이브러리 전체에 접근하지 않습니다.</li>
+    <li><strong>공유한 여정</strong>: 여정을 공유하면 그 여정의 이름, 기간, 참여자 이름, 지출·공금·주고받기 내역과 활동 기록이 서버에 저장되어 공유받은 사람과 함께 보고 편집할 수 있습니다.</li>
+    <li><strong>친구·알림</strong>: 친구 목록, 친구 요청, 공유 관련 알림.</li>
+    <li><strong>의견 보내기</strong>: 사용자가 직접 보낸 의견의 내용, 첨부 사진(최대 3장), 선택 입력한 연락처, 앱 언어·화면 경로, 기기 식별용 무작위 ID, 그리고 동의한 경우 기기 정보(플랫폼, 화면 크기, 브라우저 정보).</li>
+  </ul>
+  <p>앱은 광고 SDK, 분석(애널리틱스) 도구, 크래시 리포팅 도구를 사용하지 않으며, 위치·연락처 등 기기 정보에 접근하지 않습니다.</p>
 
-  <h2>3. 프로필 사진</h2>
-  <p>프로필 사진을 등록하면 기기의 사진 선택 화면을 통해 사진을 고르며, 선택한 사진은 기기 안에만 저장됩니다. 앱은 사진 라이브러리 전체에 접근하지 않고, 사진이 외부로 전송되지도 않습니다.</p>
+  <h2>3. 이용 목적</h2>
+  <p>수집한 정보는 로그인 유지, 공유 여정의 동기화와 함께 편집, 친구·알림 기능 제공, 문의 응대와 오류 수정에만 사용합니다. 광고나 마케팅에 사용하지 않습니다.</p>
 
-  <h2>4. 데이터 삭제</h2>
-  <p>앱을 삭제하거나 기기 설정에서 앱 데이터를 지우면 저장된 모든 정보가 함께 삭제됩니다. 데이터가 외부 서버에 남아있지 않으므로 별도로 삭제를 요청할 필요가 없습니다.</p>
+  <h2>4. 처리 위탁 및 제3자</h2>
+  <ul>
+    <li><strong>Supabase</strong>: 계정·프로필·공유 여정 데이터 저장(서버 위치: 대한민국 서울 리전).</li>
+    <li><strong>Google</strong>: Google 로그인, Google Play 인앱 리뷰 요청(Android 앱).</li>
+    <li><strong>Cloudflare</strong>: 웹 앱 호스팅.</li>
+  </ul>
+  <p>위 서비스 제공 목적 외에는 개인정보를 제3자에게 제공하거나 판매하지 않습니다. 법령에 따른 요청이 있는 경우는 예외입니다.</p>
 
-  <h2>5. 제3자 제공</h2>
-  <p>앱은 어떤 개인정보도 제3자에게 제공하거나 판매하지 않습니다. 애초에 앱 밖으로 전송되는 데이터가 없습니다.</p>
+  <h2>5. 보관 기간</h2>
+  <ul>
+    <li>계정·프로필·친구 정보: 계정을 삭제할 때까지.</li>
+    <li>공유 여정: 총무가 공유를 삭제하거나 계정을 삭제할 때까지.</li>
+    <li>의견 보내기: 처리 후 필요한 기간 동안 보관하며, 계정 삭제 시 함께 삭제합니다.</li>
+    <li>기기에만 저장된 정보: 앱에서 지우거나 앱을 삭제할 때까지.</li>
+  </ul>
 
-  <h2>6. 아동의 개인정보</h2>
-  <p>앱은 특정 연령층을 대상으로 개인정보를 수집하지 않으며, 만 14세 미만 아동으로부터 개인정보를 의도적으로 수집하지 않습니다.</p>
+  <h2>6. 계정 및 데이터 삭제</h2>
+  <p>앱의 설정 화면 또는 <a href="https://ezsplit.multivia.app/delete-account">https://ezsplit.multivia.app/delete-account</a> 에서 로그인 후 직접 계정을 삭제할 수 있습니다. 삭제하면 즉시 다음이 지워집니다: 로그인 계정, 프로필과 프로필 사진, 내가 총무인 공유 여정 전체, 받은 공유, 친구·친구 요청, 내가 보낸 의견과 첨부 사진.</p>
+  <p>다른 사람이 총무인 공유 여정에 남아 있는 내 참여자 이름은 그 여정의 정산이 깨지지 않도록 남지만, 계정 연결과 프로필 사진은 제거됩니다. 기기에 저장된 정보는 앱을 삭제하거나 앱 데이터를 지우면 삭제됩니다. 앱에서 직접 삭제할 수 없는 경우 아래 이메일로 요청하면 처리해 드립니다.</p>
 
-  <h2>7. 문의</h2>
-  <p>이 방침에 대해 궁금한 점이 있으면 아래 이메일로 문의해 주세요.</p>
-  <p><a href="mailto:latemarch.dev@gmail.com">latemarch.dev@gmail.com</a></p>
+  <h2>7. 아동의 개인정보</h2>
+  <p>앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
 
-  <h2>8. 방침 변경</h2>
-  <p>이 방침은 앱 기능이 바뀌면 함께 업데이트될 수 있으며, 변경 시 이 페이지에 최종 수정일을 갱신합니다.</p>
+  <h2>8. 문의</h2>
+  <p>개인정보 보호 책임자: ezSplit 개발자 · <a href="mailto:latemarch.dev@gmail.com">latemarch.dev@gmail.com</a></p>
+
+  <h2>9. 방침 변경</h2>
+  <p>이 방침은 앱 기능이 바뀌면 함께 업데이트되며, 변경 시 이 페이지의 최종 수정일을 갱신합니다.</p>
 </div>
 
 <div class="lang-block" lang="en">
   <h1>ezSplit Privacy Policy</h1>
-  <p class="updated">Last updated: September 21, 2026</p>
+  <p class="updated">Last updated: December 21, 2026</p>
 
-  <p>ezSplit is an app for splitting shared trip and group expenses among participants. This policy explains what data the app handles.</p>
+  <p>ezSplit is an app for splitting trip and group expenses among participants. This policy explains what data the app collects, how it is used and kept, and how you can delete it.</p>
 
-  <h2>1. No backend server</h2>
-  <p>ezSplit has no account system, sign-up, or login. All data you enter — trip names, expenses, participant names, profile photos/emoji — is stored <strong>only on your device</strong> and is never transmitted to any server.</p>
+  <h2>1. Data stored only on your device</h2>
+  <p>For trips you do not share, the trip name, participants, expenses, amounts and settlement results are stored <strong>only on your device</strong> and are not sent to any server. Saving a settlement image also happens entirely on your device.</p>
 
-  <h2>2. Data we collect</h2>
-  <p>Aside from the information you directly enter (names, amounts, an optional profile photo), the app does not collect any personal data. It contains no advertising SDKs, analytics tools, or crash-reporting services.</p>
+  <h2>2. Data stored on our server</h2>
+  <ul>
+    <li><strong>Account</strong>: when you first use the app, an anonymous account identifier (a random ID) is created. If you sign in with Google, the email address and account identifier provided by Google are linked to it.</li>
+    <li><strong>Profile</strong>: display name, color, and profile photo or emoji. Only the single photo you pick through the device's photo picker is uploaded; the app does not access your full photo library.</li>
+    <li><strong>Shared trips</strong>: when you share a trip, its name, dates, participant names, expenses, group fund and payment records, and activity log are stored so that the people you share with can view and edit it with you.</li>
+    <li><strong>Friends and notifications</strong>: your friend list, friend requests, and share-related notifications.</li>
+    <li><strong>Feedback</strong>: the content you send, attached photos (up to 3), optional contact details, app language and screen path, a random device ID, and, if you allow it, device info (platform, screen size, browser info).</li>
+  </ul>
+  <p>The app contains no advertising SDKs, analytics tools or crash-reporting services, and does not access your location or contacts.</p>
 
-  <h2>3. Profile photo</h2>
-  <p>If you set a profile photo, it is chosen through your device's native photo picker and stored only on your device. The app does not request access to your full photo library, and the photo is never uploaded anywhere.</p>
+  <h2>3. How we use data</h2>
+  <p>Data is used only to keep you signed in, sync and co-edit shared trips, provide friends and notifications, and respond to feedback and fix bugs. It is never used for advertising or marketing.</p>
 
-  <h2>4. Deleting your data</h2>
-  <p>Uninstalling the app, or clearing its data in your device settings, permanently deletes everything stored by the app. Since no data exists on any server, there is nothing further to request deletion of.</p>
+  <h2>4. Service providers and third parties</h2>
+  <ul>
+    <li><strong>Supabase</strong>: storage of account, profile and shared-trip data (server region: Seoul, South Korea).</li>
+    <li><strong>Google</strong>: Google Sign-In and Google Play in-app review prompts (Android app).</li>
+    <li><strong>Cloudflare</strong>: web app hosting.</li>
+  </ul>
+  <p>We do not share or sell personal data to any third party beyond providing these services, except where required by law.</p>
 
-  <h2>5. Third parties</h2>
-  <p>The app does not share or sell any personal data to third parties — there is no outbound data to begin with.</p>
+  <h2>5. Retention</h2>
+  <ul>
+    <li>Account, profile and friends data: until you delete your account.</li>
+    <li>Shared trips: until the trip owner deletes the share or their account.</li>
+    <li>Feedback: kept as long as needed to handle it, and deleted when you delete your account.</li>
+    <li>Data stored only on your device: until you delete it in the app or uninstall the app.</li>
+  </ul>
 
-  <h2>6. Children's privacy</h2>
-  <p>The app does not knowingly collect personal data from children under 14 and is not directed at collecting data from any specific age group.</p>
+  <h2>6. Deleting your account and data</h2>
+  <p>You can delete your account yourself after signing in, from the app's settings or at <a href="https://ezsplit.multivia.app/delete-account">https://ezsplit.multivia.app/delete-account</a>. Deletion immediately removes your sign-in account, profile and profile photo, all shared trips you own, shares you received, friends and friend requests, and feedback you sent with its photos.</p>
+  <p>In shared trips owned by someone else, your participant name stays so their settlement still adds up, but its link to your account and your profile photo are removed. Data stored on your device is deleted when you uninstall the app or clear its data. If you cannot delete your account in the app, email us and we will do it for you.</p>
 
-  <h2>7. Contact</h2>
-  <p>Questions about this policy can be sent to:</p>
-  <p><a href="mailto:latemarch.dev@gmail.com">latemarch.dev@gmail.com</a></p>
+  <h2>7. Children's privacy</h2>
+  <p>The app is not directed at children under 14 and does not knowingly collect their personal data.</p>
 
-  <h2>8. Changes</h2>
-  <p>This policy may be updated as the app's features change. Any change will be reflected by updating the "last updated" date above.</p>
+  <h2>8. Contact</h2>
+  <p>Privacy contact: the ezSplit developer · <a href="mailto:latemarch.dev@gmail.com">latemarch.dev@gmail.com</a></p>
+
+  <h2>9. Changes</h2>
+  <p>This policy is updated when the app's features change, and the "last updated" date above changes with it.</p>
 </div>
 
 </body>
